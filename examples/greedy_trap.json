@@ -1,0 +1,47 @@
+{
+  "description": "P1 sits in two cycles. Killing P1 (cost 5) fixes everything; the greedy cheapest-first rule kills P2 and P3 (cost 6).",
+  "resources": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 1
+  },
+  "processes": {
+    "P1": {
+      "allocation": {
+        "R1": 1
+      },
+      "request": {
+        "R2": 1,
+        "R3": 1
+      },
+      "cost": 5
+    },
+    "P2": {
+      "allocation": {
+        "R2": 1
+      },
+      "request": {
+        "R1": 1
+      },
+      "cost": 3
+    },
+    "P3": {
+      "allocation": {
+        "R3": 1
+      },
+      "request": {
+        "R1": 1
+      },
+      "cost": 3
+    },
+    "P4": {
+      "allocation": {
+        "R4": 1
+      },
+      "request": {},
+      "cost": 2
+    }
+  },
+  "name": "greedy_trap"
+}

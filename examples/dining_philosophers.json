@@ -1,0 +1,58 @@
+{
+  "description": "5 philosophers, 5 forks. Everyone picked up the left fork and waits for the right one.",
+  "resources": {
+    "F1": 1,
+    "F2": 1,
+    "F3": 1,
+    "F4": 1,
+    "F5": 1
+  },
+  "processes": {
+    "Phil1": {
+      "allocation": {
+        "F1": 1
+      },
+      "request": {
+        "F2": 1
+      },
+      "cost": 3
+    },
+    "Phil2": {
+      "allocation": {
+        "F2": 1
+      },
+      "request": {
+        "F3": 1
+      },
+      "cost": 5
+    },
+    "Phil3": {
+      "allocation": {
+        "F3": 1
+      },
+      "request": {
+        "F4": 1
+      },
+      "cost": 2
+    },
+    "Phil4": {
+      "allocation": {
+        "F4": 1
+      },
+      "request": {
+        "F5": 1
+      },
+      "cost": 4
+    },
+    "Phil5": {
+      "allocation": {
+        "F5": 1
+      },
+      "request": {
+        "F1": 1
+      },
+      "cost": 6
+    }
+  },
+  "name": "dining_philosophers"
+}

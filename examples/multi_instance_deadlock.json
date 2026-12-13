@@ -1,0 +1,57 @@
+{
+  "description": "Multiple instances per resource type; P1-P4 are deadlocked, only P0 can finish. Killing cheap P4 resolves it.",
+  "resources": {
+    "A": 7,
+    "B": 2,
+    "C": 6
+  },
+  "processes": {
+    "P0": {
+      "allocation": {
+        "B": 1
+      },
+      "request": {},
+      "cost": 5
+    },
+    "P1": {
+      "allocation": {
+        "A": 2
+      },
+      "request": {
+        "C": 2
+      },
+      "cost": 3
+    },
+    "P2": {
+      "allocation": {
+        "A": 3,
+        "C": 3
+      },
+      "request": {
+        "C": 1
+      },
+      "cost": 4
+    },
+    "P3": {
+      "allocation": {
+        "A": 2,
+        "B": 1,
+        "C": 1
+      },
+      "request": {
+        "A": 1
+      },
+      "cost": 7
+    },
+    "P4": {
+      "allocation": {
+        "C": 2
+      },
+      "request": {
+        "B": 2
+      },
+      "cost": 2
+    }
+  },
+  "name": "multi_instance_deadlock"
+}

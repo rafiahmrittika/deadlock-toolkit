@@ -1,0 +1,28 @@
+{
+  "description": "Textbook case: P1 holds R1 and wants R2, P2 holds R2 and wants R1.",
+  "resources": {
+    "R1": 1,
+    "R2": 1
+  },
+  "processes": {
+    "P1": {
+      "allocation": {
+        "R1": 1
+      },
+      "request": {
+        "R2": 1
+      },
+      "cost": 4
+    },
+    "P2": {
+      "allocation": {
+        "R2": 1
+      },
+      "request": {
+        "R1": 1
+      },
+      "cost": 6
+    }
+  },
+  "name": "classic_deadlock"
+}
