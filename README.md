@@ -19,3 +19,7 @@ A toolkit that **detects**, **avoids**, **recovers from** and **helps prevent** 
 1. It is a simulation.It models an operating system with data and does not control real processes.
 2. The random workloads are deliberately contention-heavy, so the results compare methods rather than measure how often deadlock happens in real systems.
 3. Termination costs are random numbers from 1 to 10, and recovery only terminates processes (no preemption or rollback).
+
+
+
+
