@@ -20,6 +20,4 @@ A toolkit that **detects**, **avoids**, **recovers from** and **helps prevent** 
 2. The random workloads are deliberately contention-heavy, so the results compare methods rather than measure how often deadlock happens in real systems.
 3. Termination costs are random numbers from 1 to 10, and recovery only terminates processes (no preemption or rollback).
 
-
-
-
+##Video Link:https://drive.google.com/drive/u/0/folders/1rhdxgNtSsYPh7EDcTqsYAgscSQLCBxBn
